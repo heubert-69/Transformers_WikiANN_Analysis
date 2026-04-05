@@ -75,10 +75,12 @@ Statistical Validation:
  -All pairwise comparisons between models were statistically significant (p < 0.001).
 - Bootstrap confidence intervals confirmed the reliability of observed performance differences.R
 - Results indicate that performance gaps are not due to random variation.
+
 Robustness Insights
 - BERT maintained stable predictions under noise perturbations.
 - DistilBERT showed moderate degradation under stress.
 - ModernBERT exhibited significant performance drops when inputs were corrupted.
+
 Interpretability Insights
 - Token-level saliency revealed that models focus heavily on entity tokens.
 - Entity words (e.g., names, locations) consistently had higher importance scores.
